@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    color-scheme: dark;
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-gece-950 text-stone-100 antialiased;
+  }
+}
+
+@layer components {
+  .kart {
+    @apply rounded-2xl border border-stone-800 bg-gece-900 p-4;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-xl px-4 py-2.5
+           text-sm font-semibold transition active:scale-[0.98]
+           disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-ana {
+    @apply btn bg-kebab-500 text-gece-950 hover:bg-kebab-400;
+  }
+  .btn-sessiz {
+    @apply btn border border-stone-700 bg-stone-900 text-stone-200 hover:bg-stone-800;
+  }
+  .btn-onay {
+    @apply btn bg-emerald-500 text-gece-950 hover:bg-emerald-400;
+  }
+  .btn-red {
+    @apply btn border border-red-900 bg-red-950 text-red-300 hover:bg-red-900;
+  }
+  .girdi {
+    @apply w-full rounded-xl border border-stone-700 bg-gece-950 px-3.5 py-2.5
+           text-[16px] text-stone-100 placeholder:text-stone-600
+           focus:border-kebab-500 focus:outline-none focus:ring-1 focus:ring-kebab-500;
+  }
+  .etiket {
+    @apply inline-flex items-center rounded-full px-2 py-0.5 text-[11px] font-semibold;
+  }
+}
